@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<style>
+      body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        background-color: whitesmoke;
+        border: 10px;
+        margin: auto;
+        font-family: Poppins;
+      }
+
+      .o > a{
+       color: blue;
+       text-decoration: none;
+       font-size: large;
+       font-family: Poppins;
+       font-weight: bold;
+
+   }
+   
+    .space{
+         justify-content: space-evenly;
+         /* width: 900px; */
+         width: 65%;
+     }  
+        .link{
+    display: flex;
+    color: black;
+    text-decoration: none;
+    gap: 20px; 
+    font-size: large; 
+    font-family: sans-serif; 
+    font-weight: bold;
+    float: right;  
+    padding-right: 20px;
+    margin-top: 2px;
+    
+    } 
+
+      .link a {
+        color: black;
+        text-decoration: none;
+      }
+
+      .link a:hover {
+        color: #2563eb;
+      }
+
+      nav {
+        /* background-color: #f8f9fa; */
+        padding: 10px 20px;
+        /* box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 6px; */
+      }
+
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+      }
+
+
+      h1 {
+        color: #2563eb;
+        font-size: xx-large;
+        font-family: Poppins;
+        font-weight: bold;
+        text-align: center;
+      }
+
+      h1 {
+        text-align: center;
+        padding: 5px;
+        margin-top: 90px;
+        margin-bottom: 0%;
+      }
+
+      p {
+        text-align: center;
+        margin-top: 0%;
+        padding-top: 0%;
+        font-weight: 100px;
+        font-size: large;
+        font-family: poppins;
+      }
+
+      .i {
+        justify-items: center;
+        align-items: center;
+      }
+
+      .container {
+        border-top-left-radius: 30px;
+        border-bottom-left-radius: 30px;
+        justify-items: center;
+        border-radius: 50px;
+        font-weight: bold;
+        cursor: pointer;
+        border: 20px;
+        outline: none;
+        margin-top: 30px;
+      }
+
+      label {
+        margin-bottom: 10px;
+        border: none;
+        outline-style: none;
+        outline: none;
+      }
+
+      button > input{
+        display: none;
+      }
+
+
+      .main.file {
+        padding: 10px;
+        margin-bottom: 20px;
+        border: 1px;
+        border-radius: 40px 40px;
+        box-sizing: border-box;
+        width: 450px;
+        height: 50px;
+        background-color: #dadafcc9;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        align-items: center;padding-inline: 20px;
+        justify-content: space-between;
+      }
+
+    input:not(.file input) {
+        padding: 10px;
+        margin-bottom: 20px;
+        border: 1px;
+        border-radius: 40px 40px;
+        box-sizing: border-box;
+        width: 450px;
+        height: 50px;
+        background-color: #dadafcc9;
+        /* justify-self: ; */
+
+      }
+      
+      .data textarea {
+        padding: 10px;
+        margin-bottom: 20px;
+        border: 1px;
+        border-radius: 10px;
+        box-sizing: border-box;
+        width: 450px;
+        height: 100px;
+        background-color: #dadafcc9;
+        min-width: 100%;
+        resize: none;
+      }
+
+      #set {
+        border-radius: 60px 60px;
+        box-sizing: border-box;
+        border: none;
+        width: 150px;
+        height: 45px;
+        background-color: #40cc16f5;
+        font-size: 20px;
+        align-items: center;
+        color: antiquewhite;
+      }
+
+      #set{
+        align-items: center;
+        margin-top: 15px;
+        
+      }
+
+      form {
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 6px;
+        padding: 60px;
+        border-radius: 10px;
+      }
+
+      @media(max-width: 600px){
+          .point{
+          width:100%;
+          float:none;
+        }
+
+      }
+       @media(min-width : 600px) and (max-width: 1025px){ 
+
+       } 
+
+       @media(min-width: 1025px){ 
+        
+       } 
+
+    </style>
+  </head>
+  <body>
+    
+  <div class="point">
+    <nav>
+      <ul>
+      <div class="o"><a href="#">Job<span>Lynk</span></a></div>
+      <div class="space"></div>
+      <div class="link"><a href="#">Dashboard</a>
+       <div class="link"><a href="#">About Us</a>
+        <div class="link"><a href="#"> Contact</a>
+        </div>
+        </div>
+        </div>
+      </ul>
+        </nav>
+    <div class="i">
+      <div>
+        <h1>Job<spa>Lynk</spa></h1>
+        <p>Application Form....</p>
+      </div>
+
+      <form>
+        <section class="container">
+          <div class="main">
+            <input type="text" placeholder="Full Name" required />
+            <label for="Full Name"></label><br />
+          </div>
+
+          <div class="main">
+            <input
+              type="text"
+              id="Skills"
+              placeholder="Skills"
+              required
+            />
+            <label for="Skills"></label><br />
+          </div> 
+
+          <div class="data">
+            <textarea
+              id="text"
+              placeholder="Tell Us More About Yourself"
+              required  
+            ></textarea>
+            <label for="Tell Us More About Yourself"></label><br/> 
+          </div>
+
+         <div class="main file">
+            <label for="Resume/CV">Resume/CV</label>
+            <input type="file" id="Resume" placeholder="upload" required />
+          </div>
+          <div id="A">
+          <button id="set">Apply</button>
+          </div>
+        </section>
+      </form>
+    </div>
+  </div>
+  </body>
+</html>
+  
+       
+       
+        
+    
+  
